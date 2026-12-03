@@ -41,6 +41,7 @@ const PAIRS = [
   ["/learning-hub", "/learning-hub/"],
   ["/services/cybersecurity", "/pages/cybersecurity/"],
   ["/services/ai-governance", "/pages/ai-governance/"],
+  ["/services/it-consulting", "/pages/it-consulting/"],
 ];
 export function hreflang(path) {
   const pair = PAIRS.find(([us, ca]) => (IS_CA ? ca : us) === path);
